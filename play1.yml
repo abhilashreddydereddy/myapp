@@ -1,0 +1,14 @@
+---
+- name: Test custom module
+  hosts: localhost
+  gather_facts: no
+
+  tasks:
+    - name: Say hello
+      helloworld:
+        name: "Ansible or..."
+      register: result
+
+    - name: Show message
+      debug:
+        msg: "{{ result.message }}"

@@ -1,0 +1,3 @@
+mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=mvn-app -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.5 -DinteractiveMode=false
+java -cp target/mvn-app-1.0-SNAPSHOT.jar com.mycompany.app.App
+

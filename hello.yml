@@ -1,0 +1,7 @@
+- name: First Playbook
+  hosts: local
+  connection: local
+  tasks:
+   - name: my first task
+     debug:
+      msg: "Ansible is a tool"
